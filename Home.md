@@ -12,6 +12,8 @@ Part of Brian Ward's open learning lab at **[sumoward.github.io](https://sumowar
 - **[Architecture](Architecture)** — Adapters, core forecasting/alerts engine, MV3 background worker, React Side Panel/Popup, and Mermaid diagram
 - **[Usage and FAQ](Usage-and-FAQ)** — Supported provider APIs, demo mode, threshold alerts, permissions, and privacy model
 
+- **[AI & Agent Lessons Learned](AI-Lessons-Learned)** — Normalizing heterogeneous AI billing APIs, MV3 Side Panel + Popup state, and deterministic forecasting tests
+
 ## What Was Explored Here
 
 - Tracking real spend, trailing 7-day burn rate, and cycle-end projections across multiple AI subscriptions and pay-as-you-go APIs
